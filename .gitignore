@@ -49,3 +49,6 @@ desktop.ini
 
 # Do not store data in notebooks folder
 notebooks/*.csv
+
+# Generated method-validation outputs
+outputs/validation/*
