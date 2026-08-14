@@ -126,3 +126,12 @@ For a quick check, use:
 For published-paper repeated-run reproduction, use:
 
 `MODE = "review_fast"`
+
+## Citation
+
+If you use this repository, methodology, or experiment configuration, please cite:
+
+Chouikh, S., Elmitwally, N., & Saeed, F. (2026).  
+Energy reliability and feasibility analysis for battery-constrained off-grid solar street lighting: an uncertainty-aware dimming control framework.  
+*Sustainable Energy Technologies and Assessments, 93*, 105315.  
+https://doi.org/10.1016/j.seta.2026.105315
