@@ -114,7 +114,7 @@ Small numerical differences may occur across environments due to package version
 The main notebook includes a `MODE` setting with several runtime options:
 
 - `light`: quick smoke test using fewer split/model seeds and a small RF grid.
-- `review_fast`: manuscript revision setting used for the repeated-run analyses.
+- `review_fast`: configuration used for the repeated-run analyses reported in the published paper.
 - `medium`: includes optional CatBoost comparison with a moderate runtime.
 - `heavy_lite`: larger RF repeated-run setting without CatBoost.
 - `heavy`: extended validation setting with more split/model seeds and optional CatBoost.
@@ -123,6 +123,6 @@ For a quick check, use:
 
 `MODE = "light"`
 
-For manuscript-level repeated-run reproduction, use:
+For published-paper repeated-run reproduction, use:
 
 `MODE = "review_fast"`
