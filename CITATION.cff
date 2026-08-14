@@ -1,9 +1,27 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite the associated paper."
+
 title: "Off-grid Streetlight Dimming Control"
+
 authors:
   - family-names: "Chouikh"
     given-names: "Salaheddine"
+
 repository-code: "https://github.com/Galuyoo/offgrid-streetlight-dimming-control"
 date-released: 2026-05-01
 license: MIT
+
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Chouikh"
+      given-names: "Salaheddine"
+    - family-names: "Elmitwally"
+      given-names: "Nouh"
+    - family-names: "Saeed"
+      given-names: "Faisal"
+  title: "Energy reliability and feasibility analysis for battery-constrained off-grid solar street lighting: an uncertainty-aware dimming control framework"
+  journal: "Sustainable Energy Technologies and Assessments"
+  volume: 93
+  year: 2026
+  doi: "10.1016/j.seta.2026.105315"
