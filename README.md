@@ -13,7 +13,7 @@
 
 This repository contains the reproducibility code and supporting research notebooks for the paper:
 
-**Uncertainty aware Dimming Control for Off grid Solar Street Lighting: Feasibility Bounds and Blackout Severity Metrics**
+**Energy reliability and feasibility analysis for battery-constrained off-grid solar street lighting: an uncertainty-aware dimming control framework**
 
 The repository provides the processed battery-cycle feature table, and a cleaned reproduction notebook for the main simulation pipeline. The code covers the core methodological components used in the paper:
 
