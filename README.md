@@ -5,6 +5,7 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Status](https://img.shields.io/badge/status-research%20code-orange)
 ![Reproducibility](https://img.shields.io/badge/reproducibility-paper%20pipeline-brightgreen)
+[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.seta.2026.105315-blue)](https://doi.org/10.1016/j.seta.2026.105315)
 ![Dataset](https://img.shields.io/badge/dataset-NASA%20Battery-lightgrey)
 ![GitHub last commit](https://img.shields.io/github/last-commit/Galuyoo/offgrid-streetlight-dimming-control?color=brightgreen)
 ![GitHub repo size](https://img.shields.io/github/repo-size/Galuyoo/offgrid-streetlight-dimming-control?color=blueviolet)
