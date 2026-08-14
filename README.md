@@ -15,6 +15,11 @@ This repository contains the reproducibility code and supporting research notebo
 
 **Energy reliability and feasibility analysis for battery-constrained off-grid solar street lighting: an uncertainty-aware dimming control framework**
 
+**Published in:** *Sustainable Energy Technologies and Assessments*, Volume 93 (2026), 105315  
+**Authors:** Salaheddine Chouikh, Nouh Elmitwally, Faisal Saeed  
+**DOI:** https://doi.org/10.1016/j.seta.2026.105315  
+**Published online:** 12 August 2026
+
 The repository provides the processed battery-cycle feature table, and a cleaned reproduction notebook for the main simulation pipeline. The code covers the core methodological components used in the paper:
 
 - grouped battery-level train/test splitting
